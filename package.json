@@ -1,0 +1,16 @@
+{
+  "name": "qazando2-20-05",
+  "version": "1.0.0",
+  "description": "🚀 Dia 2 do Bootcamp QA Automation — Automação de Testes de API com Cypress",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.15.0"
+  }
+}
